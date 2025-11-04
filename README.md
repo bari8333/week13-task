@@ -17,7 +17,7 @@ This project demonstrates a complete IoT database with device, sensor, and time-
 
 ## 🗺️ ER Diagram
 
-![ER Diagram](images/ER_diagram.png)
+![ER Diagram](https://github.com/bari8333/week13-task/blob/main/README.md)
 
 ## Tools
 - PostgreSQL + pgAdmin 4
